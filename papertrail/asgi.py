@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 """
 ASGI config for PaperTrail project.
 
@@ -14,3 +15,11 @@ from django.core.asgi import get_asgi_application
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'PaperTrail.settings')
 
 application = get_asgi_application()
+=======
+import os
+from django.core.asgi import get_asgi_application
+
+os.environ.setdefault("DJANGO_SETTINGS_MODULE", "PaperTrail.settings")
+application = get_asgi_application()
+ 
+>>>>>>> cc2be5880203d1610b89f4d7ea77b8047003dc5b

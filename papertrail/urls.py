@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 """
 URL configuration for PaperTrail project.
 
@@ -41,3 +42,12 @@ urlpatterns = [
 # Serve media files in development
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+=======
+from django.contrib import admin
+from django.urls import path
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+]
+ 
+>>>>>>> cc2be5880203d1610b89f4d7ea77b8047003dc5b
